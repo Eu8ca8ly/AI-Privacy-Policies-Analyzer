@@ -1,0 +1,82 @@
+{
+  "timestamp": 1768355436.8579478,
+  "app_name": "TikTok",
+  "content_hash": "ce5934ab",
+  "result": {
+    "app_name": "TikTok",
+    "file_name": "TikTok Privacy Policy.docx",
+    "analysis_date": "2026-01-14 09:50:36",
+    "data": {
+      "collects": [
+        "account information (username, password, date of birth, email address, telephone number, photograph, profile video)",
+        "user content (photographs, audios, videos, comments, hashtags, feedback, reviews, livestreams)",
+        "messages (content of messages, metadata)",
+        "purchase information (payment card information, billing, delivery, contact information, items purchased)",
+        "phone and social network contacts (names, phone numbers, email addresses)",
+        "proof of identity or age",
+        "correspondence information",
+        "information from surveys, research, promotions, contests, marketing campaigns",
+        "usage information (engagement with content, browsing history)",
+        "inferred information (interests, gender, age range)",
+        "technical information (IP address, device model, operating system)",
+        "location information (approximate and precise location data)",
+        "image and audio information (identifying objects, audio nature)",
+        "cookies (tracking user interaction and preferences)",
+        "information from other sources (third-party accounts, advertisers)"
+      ],
+      "uses": [
+        "fulfill requests for products, services, and support",
+        "provide and facilitate shopping features",
+        "personalise content and recommendations",
+        "send promotional materials",
+        "improve and develop the Platform",
+        "measure effectiveness of advertisements",
+        "perform analytics for creators and advertisers",
+        "support social functions and connections",
+        "enable participation in virtual items program",
+        "use User Content in advertising and marketing campaigns"
+      ],
+      "storage": [
+        "data stored on servers",
+        "data retained as long as necessary for the purposes outlined in the policy"
+      ],
+      "sharesWith": [
+        "sellers",
+        "payment and transaction fulfillment providers",
+        "advertisers and marketing partners",
+        "affiliated entities within corporate group",
+        "third-party social networks"
+      ],
+      "risks": [
+        {
+          "title": "Unauthorized Access to Personal Data",
+          "severity": "high",
+          "description": "Personal data may be accessed by unauthorized users or third parties.",
+          "reason": "Involvement of multiple third parties in data processing increases risk of breaches.",
+          "suggestion": "Implement stronger encryption and access control measures."
+        },
+        {
+          "title": "Data Misuse by Third Parties",
+          "severity": "medium",
+          "description": "Shared data with third-party partners could be misused or exploited.",
+          "reason": "Third parties may have different privacy practices and data handling capabilities.",
+          "suggestion": "Establish strict data-sharing agreements and conduct regular audits."
+        },
+        {
+          "title": "Inadequate User Control over Data",
+          "severity": "medium",
+          "description": "Users may lack sufficient control over how their data is used or shared.",
+          "reason": "Complexities in privacy policies can lead to user confusion regarding consent.",
+          "suggestion": "Simplify user consent processes and enhance transparency."
+        },
+        {
+          "title": "Location Data Vulnerability",
+          "severity": "high",
+          "description": "Collection of precise location data could lead to user tracking and privacy invasions.",
+          "reason": "Location data can be sensitive and used to identify individuals.",
+          "suggestion": "Limit the collection of precise location data and provide users with more control over their location settings."
+        }
+      ]
+    }
+  }
+}

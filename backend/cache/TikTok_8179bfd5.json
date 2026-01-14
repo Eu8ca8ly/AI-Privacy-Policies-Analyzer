@@ -1,0 +1,82 @@
+{
+  "timestamp": 1768355672.693816,
+  "app_name": "TikTok",
+  "content_hash": "8179bfd5",
+  "result": {
+    "app_name": "TikTok",
+    "file_name": "TikTok Privacy Policy.docx",
+    "analysis_date": "2026-01-14 09:54:32",
+    "data": {
+      "collects": [
+        "account information (username, password, date of birth, email address, telephone number, photograph, profile video)",
+        "user content (photographs, audios, videos, comments, hashtags, feedback, reviews, livestreams)",
+        "messages (content of messages, metadata including sent/received/read times and participants)",
+        "purchase information (payment card information, billing, delivery, contact information, items purchased)",
+        "phone and social network contacts (names, phone numbers, email addresses, public profile information)",
+        "proof of identity or age",
+        "correspondence information",
+        "information through surveys, research, promotions, contests, marketing campaigns",
+        "usage information (browsing history, interactions with content, advertisements viewed)",
+        "inferred information (interests, gender, age range)",
+        "technical information (IP address, user agent, mobile carrier, time zone settings, device model, operating system)",
+        "location information"
+      ],
+      "uses": [
+        "to register users on the platform",
+        "to recommend audio options and provide personalized recommendations",
+        "to facilitate messaging functionalities",
+        "to process purchases and payments",
+        "to sync contacts and match with existing users",
+        "to verify identity or age for certain features",
+        "to gather feedback and support information",
+        "to conduct surveys and marketing campaigns",
+        "to analyze user engagement and personalize content"
+      ],
+      "storage": [
+        "stored on the platform's servers",
+        "duration of storage is not specified"
+      ],
+      "sharesWith": [
+        "third-party platforms (when sharing content)",
+        "advertising partners (for inferred information and technical data)"
+      ],
+      "risks": [
+        {
+          "title": "Data Breach Risk",
+          "severity": "high",
+          "description": "Unauthorized access to personal information due to potential vulnerabilities.",
+          "reason": "Sensitive information is stored on servers, making it a target for hackers.",
+          "suggestion": "Implement stronger security measures and encryption protocols."
+        },
+        {
+          "title": "User Content Exposure Risk",
+          "severity": "medium",
+          "description": "User-generated content may reveal private information.",
+          "reason": "Users may inadvertently share sensitive information in posts or messages.",
+          "suggestion": "Provide clearer guidelines on what constitutes sensitive information."
+        },
+        {
+          "title": "Contact Information Misuse Risk",
+          "severity": "medium",
+          "description": "Contacts synced with the platform may be used inappropriately.",
+          "reason": "Users may not be aware of how their contacts' information is handled.",
+          "suggestion": "Enhance user consent processes and provide transparency on data usage."
+        },
+        {
+          "title": "Location Information Risk",
+          "severity": "medium",
+          "description": "Collection of location data may compromise user privacy.",
+          "reason": "Location data can be sensitive and may be used to track user movements.",
+          "suggestion": "Allow users to control and limit location data sharing."
+        },
+        {
+          "title": "Inferred Information Accuracy Risk",
+          "severity": "low",
+          "description": "Inaccurate inferences about users can lead to inappropriate content recommendations.",
+          "reason": "Inferences are based on collected data and may not always reflect true user interests.",
+          "suggestion": "Provide users with options to correct or update inferred attributes."
+        }
+      ]
+    }
+  }
+}

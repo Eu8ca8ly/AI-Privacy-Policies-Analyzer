@@ -1,0 +1,82 @@
+{
+  "timestamp": 1768355627.334827,
+  "app_name": "TikTok",
+  "content_hash": "32f7ee67",
+  "result": {
+    "app_name": "TikTok",
+    "file_name": "TikTok Privacy Policy.docx",
+    "analysis_date": "2026-01-14 09:53:47",
+    "data": {
+      "collects": [
+        "Account information (username, password, date of birth, email address, telephone number, profile video)",
+        "User content (photographs, audios, videos, comments, hashtags, feedback, reviews, livestreams)",
+        "Messages (content of messages, metadata about messages)",
+        "Purchase information (payment card information, billing, delivery, contact information)",
+        "Phone and social network contacts (names, phone numbers, email addresses)",
+        "Proof of identity or age",
+        "Correspondence information",
+        "Survey participation information",
+        "Usage information (how you engage with the platform)",
+        "Inferred information (interests, gender, age range)",
+        "Technical information (IP address, user agent, device model, operating system)",
+        "Location information (approximate and precise location data)",
+        "Image and audio information (identifying objects and scenery in user content)",
+        "Cookies and similar technologies",
+        "Information from third-party social network accounts",
+        "Information from advertisers and partners"
+      ],
+      "uses": [
+        "To improve, support, and administer the Platform",
+        "To fulfill requests for products and services",
+        "To personalize content and advertisements",
+        "To send promotional materials",
+        "To develop the Platform and conduct product development",
+        "To measure and understand the effectiveness of ads",
+        "To support social functions and user connectivity",
+        "To enable participation in interactive features",
+        "To use User Content for advertising and marketing"
+      ],
+      "storage": [
+        "Data is stored on servers as necessary for the functionality of the Platform",
+        "Duration of storage is not specified but is implied to be as long as necessary for operational purposes"
+      ],
+      "sharesWith": [
+        "Sellers and service providers",
+        "Payment and transaction fulfillment providers",
+        "Third-party social networks",
+        "Advertisers and marketing partners",
+        "Affiliated entities within the corporate group"
+      ],
+      "risks": [
+        {
+          "title": "Unauthorized Access to Personal Data",
+          "severity": "high",
+          "description": "Personal data may be accessed by unauthorized users or third parties.",
+          "reason": "Data shared through messaging and user content can be seen by others.",
+          "suggestion": "Implement stronger encryption and access controls to protect user data."
+        },
+        {
+          "title": "Data Misuse by Third Parties",
+          "severity": "medium",
+          "description": "Shared information with third parties may be misused or mishandled.",
+          "reason": "Data shared with advertisers and partners may not be securely managed.",
+          "suggestion": "Regularly audit third-party data handling practices and policies."
+        },
+        {
+          "title": "Inadequate User Control Over Data",
+          "severity": "medium",
+          "description": "Users may not have adequate control over their personal information and how it is used.",
+          "reason": "Users may be unaware of data collection and sharing practices.",
+          "suggestion": "Enhance transparency and provide users with easy-to-use data management tools."
+        },
+        {
+          "title": "Location Data Exposure",
+          "severity": "high",
+          "description": "Collection of precise location data could expose users to privacy risks.",
+          "reason": "Users may inadvertently share sensitive location information.",
+          "suggestion": "Allow users to easily manage location data sharing permissions."
+        }
+      ]
+    }
+  }
+}

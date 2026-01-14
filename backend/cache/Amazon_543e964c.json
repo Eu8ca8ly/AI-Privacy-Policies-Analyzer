@@ -1,0 +1,69 @@
+{
+  "timestamp": 1768360779.462531,
+  "app_name": "Amazon",
+  "content_hash": "543e964c",
+  "result": {
+    "app_name": "Amazon",
+    "file_name": "Amazon Privacy Policy.docx",
+    "analysis_date": "2026-01-14 11:19:39",
+    "data": {
+      "collects": [
+        "Information you provide",
+        "Automatic information about your use of Amazon Services",
+        "Information from other sources"
+      ],
+      "uses": [
+        "Operate, provide, develop, and improve products and services",
+        "Purchase and delivery of products and services",
+        "Provide, troubleshoot, and improve Amazon Services",
+        "Recommendations and personalization",
+        "Provide voice, image and camera services",
+        "Comply with legal obligations",
+        "Communicate with you",
+        "Advertising",
+        "Fraud prevention and credit risks"
+      ],
+      "storage": [
+        "Stored in secure systems with encryption protocols",
+        "Maintained physical, electronic, and procedural safeguards"
+      ],
+      "sharesWith": [
+        "Third-party service providers",
+        "Subsidiaries of Amazon.com, Inc.",
+        "Third parties involved in transactions",
+        "Businesses in case of business transfers",
+        "Law enforcement and organizations for fraud protection"
+      ],
+      "risks": [
+        {
+          "title": "Data Breach Risk",
+          "severity": "high",
+          "description": "Personal information may be exposed in the event of a security breach.",
+          "reason": "Despite security measures, no system is completely secure.",
+          "suggestion": "Implement stronger encryption and regular security audits."
+        },
+        {
+          "title": "Unauthorized Access Risk",
+          "severity": "medium",
+          "description": "Users may face risks if their accounts are accessed without permission.",
+          "reason": "Weak passwords or shared devices can lead to unauthorized access.",
+          "suggestion": "Encourage users to use unique passwords and sign out after use."
+        },
+        {
+          "title": "Data Sharing with Third Parties",
+          "severity": "medium",
+          "description": "Personal information may be shared with third parties, raising privacy concerns.",
+          "reason": "Reliance on third-party services increases the risk of data misuse.",
+          "suggestion": "Limit data sharing to essential information only."
+        },
+        {
+          "title": "Advertising Identifier Usage",
+          "severity": "low",
+          "description": "Using advertising identifiers may lead to targeted advertising without explicit consent.",
+          "reason": "Users may not be fully aware of how their information is being used for ads.",
+          "suggestion": "Provide clearer options for users to opt-out of personalized advertising."
+        }
+      ]
+    }
+  }
+}
